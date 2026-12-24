@@ -1,17 +1,13 @@
-
-
-const StudentNav = () => {
+export default function StudentNav() {
   return (
-    <nav aria-label="คะแนนนักศึกษา" className="mb-4 flex flex-wrap items-center justify-center gap-2 md:flex-nowrap">
-      
-      <span className="text-lg font-semibold text-gray-900 dark:text-white">
-        NPRU Student Grade
-      </span>
-      <button className="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded" onClick={() => console.log("Logging out...")}>
-        ออกจากระบบ
+    <nav className="flex flex-col gap-2 rounded-lg border bg-white p-2 sm:flex-row">
+      <button className="flex-1 rounded-md bg-gray-800 px-4 py-3 text-sm font-semibold text-white">
+        📊 คะแนนและเกรด
+      </button>
+
+      <button className="flex-1 rounded-md px-4 py-3 text-sm font-semibold text-gray-700 hover:bg-gray-100">
+        👤 ประวัตินักศึกษา
       </button>
     </nav>
   );
 }
-
-export default StudentNav;

@@ -6,7 +6,7 @@ export default function CourseCard({ course }) {
   const [showDetails, setShowDetails] = useState(false);
 
   return (
-    <article className="rounded-xl border border-gray-300 bg-blue-100 p-4 shadow-sm">
+    <article className="rounded-xl border border-gray-700 bg-blue-100 p-4 shadow-sm">
       <p className="text-xs font-semibold text-gray-500">
         {course.code} | {course.credits} หน่วยกิต
       </p>

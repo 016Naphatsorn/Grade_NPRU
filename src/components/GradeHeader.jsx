@@ -1,6 +1,5 @@
-import TermSelect from "./TermSelect";
 
-export default function GradeHeader({ term, setTerm }) {
+export default function GradeHeader() {
   return (
     <section className=" rounded-xl border border-gray-700 bg-blue-100 p-5 m-2 ">
       <p className="text-xs text-gray-500">
@@ -12,7 +11,7 @@ export default function GradeHeader({ term, setTerm }) {
           ตรวจสอบคะแนนและเกรด
         </h1>
 
-        <TermSelect term={term} setTerm={setTerm} />
+        
       </div>
     </section>
   );

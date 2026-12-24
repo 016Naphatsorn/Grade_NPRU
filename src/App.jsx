@@ -13,7 +13,7 @@ import StudenNav from './components/StudentNav';
 function App() {
 
   return (
-    <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <main className="mx-auto max-w-6xl px-6 sm:px-6 lg:px-8 m-5">
     
      <StudenNav />
 

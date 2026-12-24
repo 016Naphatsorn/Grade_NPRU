@@ -43,7 +43,7 @@ const courses = [
 export default function CourseList() {
   return (
     <section>
-      <div className="mb-4 flex items-center justify-between">
+      <div className="mb-4 flex items-center justify-between m-2">
         <h2 className="text-lg font-bold">
           รายวิชาที่ลงทะเบียน
         </h2>
@@ -53,7 +53,7 @@ export default function CourseList() {
         </span>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 ">
         {courses.map((course) => (
           <CourseCard key={course.code} course={course} />
         ))}

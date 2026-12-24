@@ -2,7 +2,7 @@ import TermSelect from "./TermSelect";
 
 export default function GradeHeader({ term, setTerm }) {
   return (
-    <section className="rounded-xl border border-gray-300 bg-white p-5">
+    <section className=" rounded-xl border border-gray-700 bg-blue-100 p-5 m-2 ">
       <p className="text-xs text-gray-500">
         มหาวิทยาลัยราชภัฏนครปฐม
       </p>
